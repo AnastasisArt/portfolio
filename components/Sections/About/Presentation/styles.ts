@@ -72,10 +72,6 @@ export const Text = styled.p`
 
 export const StrongText = styled.span`
   font-weight: ${TYPOGRAPHY.fw.bold};
-  &.back{
-    color: ${COLORS.lightblue};
-  }
-
   @media (min-width: ${BP.lg}) {
     font-weight: ${TYPOGRAPHY.fw.semiBold};
   }

@@ -1,22 +1,18 @@
 "use client";
-import React, { useState } from "react";
+import { useState } from "react";
 import { Container, Title, Subtitle, Text, StrongText } from "./styles";
 import type { Common } from "@/lib/i18n/dicts";
 import { Accordion } from "@/components/ui/Accordion/Accordion";
 
 type Props = Pick<Common, "subtitle_role" | "about_text">;
-type Section = { title: string; text?: string };
 
 export default function Presentation({ subtitle_role, about_text }: Props) {
   const [openIndex, setOpenIndex] = useState<number>(0);
+  const { intro, vision, goals } = about_text.sections;
+
   const handleToggle = (index: number)=> {
     if (openIndex !== index) setOpenIndex(index);
   };
-
-  const sections: (Section & { index: number })[] = [
-    { index: 1, title: about_text.sections.vision.title, text: about_text.sections.vision.text },
-    { index: 2, title: about_text.sections.goals.title }
-  ];
 
   return (
     <Container>
@@ -29,37 +25,54 @@ export default function Presentation({ subtitle_role, about_text }: Props) {
       </Title>
 
       <Accordion
-        title={about_text.sections.intro.title}
+        title={intro.title}
         isOpen={openIndex === 0}
         onToggle={()=> handleToggle(0)}
       >
         <Text>
-          {about_text.sections.intro.text1}
+          {intro.text1}
+          <StrongText>{intro.text_strong1}</StrongText>
+          {intro.text2}
+          <StrongText>{intro.text_strong2}</StrongText>
+          {intro.text3}
         </Text>
       </Accordion>
 
-      {sections.map((section)=> (
-        <Accordion
-          key={section.title}
-          title={section.title}
-          isOpen={openIndex === section.index}
-          onToggle={()=> handleToggle(section.index)}
-        >
-          {section.index === 2 ? (
-            <Text>
-              {about_text.sections.goals.text1}
-              {about_text.sections.goals.text2}
-              {about_text.sections.goals.text3}
-              <StrongText>{about_text.sections.goals.text_strong1}</StrongText>
-              {about_text.sections.goals.text4}
-              <StrongText>{about_text.sections.goals.text_strong2}</StrongText>
-              {about_text.sections.goals.text5}
-            </Text>
-          ) : (
-            <Text>{section.text ?? ""}</Text>
-          )}
-        </Accordion>
-      ))}
+      <Accordion
+        title={vision.title}
+        isOpen={openIndex === 1}
+        onToggle={()=> handleToggle(1)}
+      >
+        <Text>
+          {vision.text1}
+          <StrongText>{vision.text_strong1}</StrongText>
+          {vision.text2}
+          <StrongText>{vision.text_strong2}</StrongText>
+          {vision.text3}
+          <StrongText>{vision.text_strong3}</StrongText>
+          {vision.text4}
+          <StrongText>{vision.text_strong4}</StrongText>
+          {vision.text5}
+          <StrongText>{vision.text_strong5}</StrongText>
+          {vision.text6}
+        </Text>
+      </Accordion>
+
+      <Accordion
+        title={goals.title}
+        isOpen={openIndex === 2}
+        onToggle={()=> handleToggle(2)}
+      >
+        <Text>
+          {goals.text1}
+          {goals.text2}
+          {goals.text3}
+          <StrongText>{goals.text_strong1}</StrongText>
+          {goals.text4}
+          <StrongText>{goals.text_strong2}</StrongText>
+          {goals.text5}
+        </Text>
+      </Accordion>
     </Container>
   );
 }

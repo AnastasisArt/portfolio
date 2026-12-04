@@ -18,20 +18,34 @@
   "about_text": {
     "sections": {
       "intro": {
-        "title": "Profile",
-        "text1": "Je suis diplômée d'une Licence Professionnelle en Conception et Développement d'Applications et en septembre j'intégrerai un Master Informatique & Mobilité.\n\nLes deux prochaines années seront principalement consacrées à l'intelligence artificielle, la cybersécurité, l'algorithmique, les systèmes distribués et l'informatique des objets.\n\nUn programme aussi ambitieux qu'exigeant.\nSi c'était facile, ce serait moins drôle. 😎\n\nAu final, ce qui m'attire le plus reste l'architecture logicielle, la modélisation des données et l'impact des choix techniques sur les applications."
+        "title": "Profil",
+        "text1": "Depuis septembre 2026, je partage mon temps entre Veolia et l’UHA 4.0, où je prépare un master Informatique & Mobilité, dans la continuité de ma licence professionnelle en conception et développement d’applications.\n\nJe me considère avant tout comme une développeuse back-end. Au-delà de l’intérêt technique que j’y trouve, j’aime la ",
+        "text_strong1": "responsabilité",
+        "text2": " qui accompagne ce rôle.\n\nPerfectionniste et probablement ma propre critique la plus redoutable, j’aime autant ",
+        "text_strong2": "construire",
+        "text3": " mon raisonnement que le mettre à mal. Imaginer un système, le modéliser, en éprouver la cohérence, en chercher les failles.\n\nJ’aime comprendre les implications d’une décision technique, anticiper ses conséquences et ne pas me contenter d’une solution sous prétexte qu’elle fonctionne. Je peux d’ailleurs prendre un plaisir assez fou à réfléchir à un détail dont personne ne se rendra probablement jamais compte.\n\nJ’ai aussi un faible pour l’algorithmique et une fascination grandissante pour les mathématiques. Il m’arrive de me creuser la tête pendant des jours pour finalement découvrir une solution d’une simplicité presque vexante."
       },
       "vision": {
-        "title": "Approche",
-        "text": "Je pars du principe qu'il n'existe pas de solution universelle. Les choix techniques n'ont de valeur que lorsqu'ils répondent au contexte et aux contraintes du projet.\n\nJe me considère avant tout comme une développeuse back-end. C'est là que se concentrent la logique métier, la sécurité, l'intégrité des données et une grande partie des choix d'architecture.\nJ'ai également été amenée à travailler sur le front-end, ce qui me donne une vision plus globale des applications.\n\nEn équipe, je m'oriente naturellement vers le back-end. Dans des contextes plus autonomes, sur des besoins concrets, je prends en charge le développement et j'adapte mon rôle en fonction des contraintes.\n\nUn back-end n'est jamais invisible, il se voit toujours dans les limites de l'interface.\nC'est pourquoi je me place du point de vue de l'utilisateur final, sans oublier les plus créatifs d'entre eux… ceux qui cherchent à éprouver ou contourner le système."
+        "title": "État d’esprit",
+        "text1": "J’aime l’informatique pour tout ce qu’elle nous permet d’imaginer et cette étrange faculté qu’elle a de nous ",
+        "text_strong1": "émerveiller",
+        "text2": " avec des choses parfois incroyablement simples. J’aime les idées improbables, les expérimentations, les gens qui explorent un sujet par pure fascination… Je trouve ça assez beau de pouvoir grandir sans perdre cette ",
+        "text_strong2": "curiosité",
+        "text3": " d’enfant.\n\nParadoxalement, j’éprouve presque autant d’enthousiasme à découvrir que je suis complètement nulle dans un domaine qu’à réaliser que j’en maîtrise enfin un petit bout. Chaque fois que je pense avoir réduit l’étendue de mon ",
+        "text_strong3": "ignorance",
+        "text4": ", je découvre qu’elle est encore plus vaste que je ne l’imaginais...\n\nÀ mes yeux, l’ambition, la rigueur et la passion sont ",
+        "text_strong4": "complémentaires",
+        "text5": ". J’aime les projets dans lesquels on peut se permettre d’être exigeant, de remettre les choses en question, de viser toujours un peu plus haut. Et j’aime cette ",
+        "text_strong5": "énergie",
+        "text6": " assez communicative que l’on retrouve lorsque plusieurs personnes tiennent réellement à ce qu’elles construisent."
       },
       "goals": {
         "title": "Objectifs",
-        "text1": "Contribuer un jour à des projets liés à l'astrophysique ou à l'exploration spatiale.\n",
-        "text2": "Évoluer aux côtés de personnes passionnées et profondément investies dans leur domaine.\n",
-        "text3": "Ne jamais perdre le plaisir d'",
+        "text1": "Contribuer un jour, à mon échelle, à des projets liés à l’astrophysique ou à l’exploration spatiale.\n",
+        "text2": "Continuer à croiser le chemin de gens éperdument passionnés par ce qu’ils font.\n",
+        "text3": "Ne jamais perdre le plaisir d’",
         "text_strong1": "apprendre",
-        "text4": "... ni celui de ",
+        "text4": "… ni celui de ",
         "text_strong2": "transmettre",
         "text5": "."
       }
@@ -40,8 +54,7 @@
 
   "footer": {
     "fun_quotes": [
-      "À la recherche du prochain défi.",
-      "Moins de magie, plus de logique.",
+      "La simplicité est parfois terriblement compliquée.",
       "Le code raconte toujours la vérité."
     ]
   },

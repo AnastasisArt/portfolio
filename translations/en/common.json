@@ -19,11 +19,25 @@
     "sections": {
       "intro": {
         "title": "Profile",
-        "text1": "I hold a professional degree in Application Design and Development, and this September I'll be starting a Master's program in Computer Science and Mobility.\n\nOver the next two years, I'll mainly be focusing on artificial intelligence, cybersecurity, algorithms, distributed systems, and IoT.\n\nAn ambitious and demanding program.\nIf it were easy, it wouldn't be nearly as fun. 😎\n\nAt the end of the day, what draws me the most is software architecture, data modeling, and the impact technical decisions have on applications."
+        "text1": "Since September 2026, I’ve been dividing my time between Veolia and UHA 4.0, where I’m pursuing a Master’s degree in Computer Science & Mobility, following my professional Bachelor’s degree in Application Design and Development.\n\nI consider myself first and foremost a back-end developer. Beyond the technical aspects, I enjoy the ",
+        "text_strong1": "responsibility",
+        "text2": " that comes with this role.\n\nA perfectionist and probably my own harshest critic, I enjoy ",
+        "text_strong2": "building",
+        "text3": " my reasoning just as much as challenging it. Imagining a system, modelling it, testing its coherence, looking for flaws.\n\nI like understanding the implications of a technical decision, anticipating its consequences and not settling for a solution simply because it works. I can take an almost ridiculous amount of pleasure in thinking through a detail that no one will probably ever notice.\n\nI also have a soft spot for algorithms and a growing fascination with mathematics. Sometimes I spend days wrestling with a problem, only to discover a solution so simple it’s almost annoying."
       },
       "vision": {
-        "title": "Approach",
-        "text": "I work on the assumption that there is no universal solution. Technical decisions only have value when they fit the context and constraints of the project.\n\nI see myself primarily as a back-end developer. That's where business logic, security, data integrity, and a large part of architectural decisions come together.\nI've also worked on the front-end, which gives me a broader understanding of how applications fit together.\n\nIn a team, I naturally gravitate toward back-end development. In more autonomous environments, I take ownership of development and adapt my role to the project's needs and constraints.\n\nA back-end is never invisible, it always shows through the limits of the interface.\nThat's why I think from the perspective of the end user, without forgetting the more creative ones... the ones who try to push or bypass the system."
+        "title": "Mindset",
+        "text1": "I love computer science for everything it allows us to imagine and its peculiar ability to ",
+        "text_strong1": "amaze",
+        "text2": " us with sometimes incredibly simple things. I love unlikely ideas, experiments, and people who explore a subject out of sheer fascination… I think there’s something quite beautiful about growing up without losing that childlike ",
+        "text_strong2": "curiosity",
+        "text3": ".\n\nParadoxically, I get almost as excited about discovering how little I know about something as I do about finally getting the hang of a small part of it. Every time I think I’ve narrowed the scope of my ",
+        "text_strong3": "ignorance",
+        "text4": ", I discover it’s even wider than I imagined...\n\nTo me, ambition, rigour and passion are ",
+        "text_strong4": "complementary",
+        "text5": ". I enjoy projects where we can set high standards, question things and always aim a little higher. And I love that contagious ",
+        "text_strong5": "energy",
+        "text6": " that emerges when several people genuinely care about what they’re building."
       },
       "goals": {
         "title": "Goals",

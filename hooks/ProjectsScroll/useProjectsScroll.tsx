@@ -43,7 +43,7 @@ export const useProjectsScroll = ({
       const viewportWidth = window.innerWidth;
 
       //mobile/tablet < 1024px ---> classic vertical behavior
-      const isMobile = viewportWidth < BP_PX.lg;
+      const isMobile = viewportWidth < BP_PX.xl;
       //position verticale absolue du début de Projects
       const projectsTop = getAbsTop(projects);
 

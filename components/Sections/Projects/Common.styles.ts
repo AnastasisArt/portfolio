@@ -10,7 +10,7 @@ export const Container = styled.div`
   align-items: center;
   justify-content: center;
   flex-wrap: nowrap;
-  gap: 0;
+  gap: 1.5rem;
   width: 100%;
   max-width: 92vw;
   min-height: auto;
@@ -18,10 +18,12 @@ export const Container = styled.div`
 
   @media (min-width: ${BP.md}) {
     max-width: 85vw;
+    gap: 2rem;
   }
 
   @media (min-width: ${BP.lg}) {
     max-width: 80vw;
+    gap: 3rem;
   }
   
   @media (min-width: ${BP.xl}) {
@@ -64,7 +66,7 @@ export const Left = styled.div`
     object-fit: contain;
   }
   
-  @media (min-width: ${BP.lg}px) and (max-width: ${BP_PX.xl - 1}px) {
+  @media (min-width: ${BP.lg}) and (max-width: ${BP_PX.xl - 1}px) {
     img {
       max-width: 85%;
     }

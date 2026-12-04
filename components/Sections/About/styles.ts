@@ -21,6 +21,10 @@ export const Wrapper = styled.div`
     flex-direction: row;
     justify-content: space-between;
     max-width: 1320px;
+    padding: 3rem 0 6rem;
+  }
+
+  @media (min-width: ${BP.xl}) {
     padding: 0;
   }
 `;
